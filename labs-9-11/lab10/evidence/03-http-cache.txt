@@ -1,0 +1,28 @@
+NAME                     IMAGE                COMMAND                  SERVICE   CREATED         STATUS                   PORTS
+q1wf3-devops10-app-1     q1wf3-devops10-app   "/app/server"            app       8 seconds ago   Up 4 seconds (healthy)   127.0.0.1:19100->8080/tcp
+q1wf3-devops10-db-1      postgres:16-alpine   "docker-entrypoint.s…"   db        8 seconds ago   Up 6 seconds (healthy)   5432/tcp
+q1wf3-devops10-proxy-1   nginx:alpine         "/docker-entrypoint.…"   proxy     7 seconds ago   Up Less than a second    127.0.0.1:19101->80/tcp
+
+POST /tickets
+{"id":"63ae34cf-7720-4530-816c-ac63539da698"}
+
+GET /tickets/{id} via Nginx (first and second request)
+HTTP/1.1 200 OK
+X-Cache-Status: MISS
+{"ticket":{"id":"63ae34cf-7720-4530-816c-ac63539da698","event_name":"Compose","seat":"B8","price":1500,"sold":false}}
+HTTP/1.1 200 OK
+X-Cache-Status: HIT
+{"ticket":{"id":"63ae34cf-7720-4530-816c-ac63539da698","event_name":"Compose","seat":"B8","price":1500,"sold":false}}
+
+PATCH /tickets/{id}/sell
+HTTP/1.1 200 OK
+{}
+
+GET after TTL
+HTTP/1.1 200 OK
+X-Cache-Status: EXPIRED
+{"ticket":{"id":"63ae34cf-7720-4530-816c-ac63539da698","event_name":"Compose","seat":"B8","price":1500,"sold":true}}
+
+Repeated PATCH
+HTTP/1.1 409 Conflict
+{"error":"ticket already sold"}

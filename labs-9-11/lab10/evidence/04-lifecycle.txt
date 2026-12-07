@@ -1,0 +1,135 @@
+stop
+ Container q1wf3-devops10-proxy-1 Stopping
+ Container q1wf3-devops10-proxy-1 Stopped
+ Container q1wf3-devops10-app-1 Stopping
+ Container q1wf3-devops10-app-1 Stopped
+ Container q1wf3-devops10-db-1 Stopping
+ Container q1wf3-devops10-db-1 Stopped
+app exited
+db exited
+proxy exited
+q1wf3-devops10_backend
+q1wf3-devops10_pgdata
+ Container q1wf3-devops10-db-1 Starting
+ Container q1wf3-devops10-db-1 Started
+ Container q1wf3-devops10-db-1 Waiting
+ Container q1wf3-devops10-db-1 Healthy
+ Container q1wf3-devops10-app-1 Starting
+ Container q1wf3-devops10-app-1 Started
+ Container q1wf3-devops10-app-1 Waiting
+ Container q1wf3-devops10-app-1 Healthy
+ Container q1wf3-devops10-proxy-1 Starting
+ Container q1wf3-devops10-proxy-1 Started
+ Container q1wf3-devops10-proxy-1 Waiting
+ Container q1wf3-devops10-app-1 Waiting
+ Container q1wf3-devops10-db-1 Waiting
+ Container q1wf3-devops10-app-1 Healthy
+ Container q1wf3-devops10-db-1 Healthy
+ Container q1wf3-devops10-proxy-1 Healthy
+
+down and up
+ Container q1wf3-devops10-proxy-1 Stopping
+ Container q1wf3-devops10-proxy-1 Stopped
+ Container q1wf3-devops10-proxy-1 Removing
+ Container q1wf3-devops10-proxy-1 Removed
+ Container q1wf3-devops10-app-1 Stopping
+ Container q1wf3-devops10-app-1 Stopped
+ Container q1wf3-devops10-app-1 Removing
+ Container q1wf3-devops10-app-1 Removed
+ Container q1wf3-devops10-db-1 Stopping
+ Container q1wf3-devops10-db-1 Stopped
+ Container q1wf3-devops10-db-1 Removing
+ Container q1wf3-devops10-db-1 Removed
+ Network q1wf3-devops10_backend Removing
+ Network q1wf3-devops10_backend Removed
+q1wf3-devops10_pgdata
+ Network q1wf3-devops10_backend Creating
+ Network q1wf3-devops10_backend Created
+ Container q1wf3-devops10-db-1 Creating
+ Container q1wf3-devops10-db-1 Created
+ Container q1wf3-devops10-app-1 Creating
+ Container q1wf3-devops10-app-1 Created
+ Container q1wf3-devops10-proxy-1 Creating
+ Container q1wf3-devops10-proxy-1 Created
+ Container q1wf3-devops10-db-1 Starting
+ Container q1wf3-devops10-db-1 Started
+ Container q1wf3-devops10-db-1 Waiting
+ Container q1wf3-devops10-db-1 Healthy
+ Container q1wf3-devops10-app-1 Starting
+ Container q1wf3-devops10-app-1 Started
+ Container q1wf3-devops10-app-1 Waiting
+ Container q1wf3-devops10-app-1 Healthy
+ Container q1wf3-devops10-proxy-1 Starting
+ Container q1wf3-devops10-proxy-1 Started
+ Container q1wf3-devops10-app-1 Waiting
+ Container q1wf3-devops10-db-1 Waiting
+ Container q1wf3-devops10-proxy-1 Waiting
+ Container q1wf3-devops10-proxy-1 Healthy
+ Container q1wf3-devops10-db-1 Healthy
+ Container q1wf3-devops10-app-1 Healthy
+{"ticket":{"id":"63ae34cf-7720-4530-816c-ac63539da698","event_name":"Compose","seat":"B8","price":1500,"sold":true}}
+
+New port via APP_PORT
+ Container q1wf3-devops10-db-1 Running
+ Container q1wf3-devops10-app-1 Recreate
+ Container q1wf3-devops10-app-1 Recreated
+ Container q1wf3-devops10-proxy-1 Running
+ Container q1wf3-devops10-db-1 Waiting
+ Container q1wf3-devops10-db-1 Healthy
+ Container q1wf3-devops10-app-1 Starting
+ Container q1wf3-devops10-app-1 Started
+ Container q1wf3-devops10-app-1 Waiting
+ Container q1wf3-devops10-app-1 Healthy
+ Container q1wf3-devops10-db-1 Waiting
+ Container q1wf3-devops10-proxy-1 Waiting
+ Container q1wf3-devops10-app-1 Waiting
+ Container q1wf3-devops10-db-1 Healthy
+ Container q1wf3-devops10-app-1 Healthy
+ Container q1wf3-devops10-proxy-1 Healthy
+127.0.0.1:19102
+ok dev
+
+down -v and up
+ Container q1wf3-devops10-proxy-1 Stopping
+ Container q1wf3-devops10-proxy-1 Stopped
+ Container q1wf3-devops10-proxy-1 Removing
+ Container q1wf3-devops10-proxy-1 Removed
+ Container q1wf3-devops10-app-1 Stopping
+ Container q1wf3-devops10-app-1 Stopped
+ Container q1wf3-devops10-app-1 Removing
+ Container q1wf3-devops10-app-1 Removed
+ Container q1wf3-devops10-db-1 Stopping
+ Container q1wf3-devops10-db-1 Stopped
+ Container q1wf3-devops10-db-1 Removing
+ Container q1wf3-devops10-db-1 Removed
+ Volume q1wf3-devops10_pgdata Removing
+ Network q1wf3-devops10_backend Removing
+ Volume q1wf3-devops10_pgdata Removed
+ Network q1wf3-devops10_backend Removed
+ Network q1wf3-devops10_backend Creating
+ Network q1wf3-devops10_backend Created
+ Volume q1wf3-devops10_pgdata Creating
+ Volume q1wf3-devops10_pgdata Created
+ Container q1wf3-devops10-db-1 Creating
+ Container q1wf3-devops10-db-1 Created
+ Container q1wf3-devops10-app-1 Creating
+ Container q1wf3-devops10-app-1 Created
+ Container q1wf3-devops10-proxy-1 Creating
+ Container q1wf3-devops10-proxy-1 Created
+ Container q1wf3-devops10-db-1 Starting
+ Container q1wf3-devops10-db-1 Started
+ Container q1wf3-devops10-db-1 Waiting
+ Container q1wf3-devops10-db-1 Healthy
+ Container q1wf3-devops10-app-1 Starting
+ Container q1wf3-devops10-app-1 Started
+ Container q1wf3-devops10-app-1 Waiting
+ Container q1wf3-devops10-app-1 Healthy
+ Container q1wf3-devops10-proxy-1 Starting
+ Container q1wf3-devops10-proxy-1 Started
+ Container q1wf3-devops10-proxy-1 Waiting
+ Container q1wf3-devops10-app-1 Waiting
+ Container q1wf3-devops10-db-1 Waiting
+ Container q1wf3-devops10-db-1 Healthy
+ Container q1wf3-devops10-app-1 Healthy
+ Container q1wf3-devops10-proxy-1 Healthy
+GET original ticket: HTTP 404

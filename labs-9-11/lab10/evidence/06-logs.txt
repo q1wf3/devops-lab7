@@ -1,0 +1,8 @@
+app-1  | level=info svc=ticket ts=2026-12-07T09:42:09.459795007Z caller=main.go:48 msg="service started"
+app-1  | level=info svc=ticket ts=2026-12-07T09:42:09.468001257Z caller=main.go:104 transport=gRPC addr=:9090
+app-1  | level=info svc=ticket ts=2026-12-07T09:42:09.46831734Z caller=main.go:98 transport=HTTP addr=:8080
+app-1  | level=error svc=ticket ts=2026-12-07T09:42:13.573425758Z caller=service.go:46 method=GetByID err="ticket not found"
+app-1  | level=error svc=ticket ts=2026-12-07T09:42:16.125340843Z caller=main.go:117 exit=terminated
+app-1  | level=info svc=ticket ts=2026-12-07T09:42:16.125463343Z caller=main.go:49 msg="service ended"
+
+app-1 exited with code 0

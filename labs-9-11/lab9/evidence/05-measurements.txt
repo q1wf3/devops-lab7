@@ -1,0 +1,20 @@
+evidence/01-naive.log
+#3 transferring context: 2B done
+#5 transferring context: 526.61kB done
+evidence/02-ignore.log
+#3 transferring context: 99B done
+#5 transferring context: 151B done
+q1wf3-lab9:naive 309730884 bytes
+q1wf3-lab9:ignored 309205766 bytes
+q1wf3-lab9:alpine 5556517 bytes
+q1wf3-lab9:1 2916699 bytes
+USER=nonroot:nonroot
+REPOSITORY   TAG       DIGEST                                                                    IMAGE ID       CREATED          SIZE
+q1wf3-lab9   1         sha256:b77ee6e7116fc52735ec4ac82bff33c35cd79eae504f02e5fdeaf6e29d14fdf4   b77ee6e7116f   1 second ago     13.6MB
+q1wf3-lab9   1.0       sha256:b77ee6e7116fc52735ec4ac82bff33c35cd79eae504f02e5fdeaf6e29d14fdf4   b77ee6e7116f   1 second ago     13.6MB
+q1wf3-lab9   1.0.0     sha256:b77ee6e7116fc52735ec4ac82bff33c35cd79eae504f02e5fdeaf6e29d14fdf4   b77ee6e7116f   1 second ago     13.6MB
+q1wf3-lab9   latest    sha256:b77ee6e7116fc52735ec4ac82bff33c35cd79eae504f02e5fdeaf6e29d14fdf4   b77ee6e7116f   1 second ago     13.6MB
+q1wf3-lab9   stable    sha256:b77ee6e7116fc52735ec4ac82bff33c35cd79eae504f02e5fdeaf6e29d14fdf4   b77ee6e7116f   1 second ago     13.6MB
+q1wf3-lab9   alpine    sha256:f6c131c96920895dbeb82e1fefd71ee051d9ee7d91aec1e92eae1b501835065b   f6c131c96920   7 seconds ago    19.2MB
+q1wf3-lab9   ignored   sha256:d6fc7d10948bb506553117b48228d26b44bc8b1c928954b97d9cade68c41ee73   d6fc7d10948b   13 seconds ago   1.31GB
+q1wf3-lab9   naive     sha256:301187df1f16a8d0893926615bc30ef98e9b8d4f27f037b845ed9887940dcd0b   301187df1f16   18 seconds ago   1.31GB

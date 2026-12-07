@@ -1,0 +1,22 @@
+service/ticket-service configured
+NAME             TYPE           CLUSTER-IP      EXTERNAL-IP   PORT(S)        AGE
+ticket-service   LoadBalancer   10.96.156.135   <pending>     80:31584/TCP   28s
+Name:                     ticket-service
+Namespace:                q1wf3-lab11
+Labels:                   <none>
+Annotations:              <none>
+Selector:                 app=ticket-service
+Type:                     LoadBalancer
+IP Family Policy:         SingleStack
+IP Families:              IPv4
+IP:                       10.96.156.135
+IPs:                      10.96.156.135
+Port:                     http  80/TCP
+TargetPort:               http/TCP
+NodePort:                 http  31584/TCP
+Endpoints:                10.244.0.11:8080,10.244.0.14:8080
+Session Affinity:         None
+External Traffic Policy:  Cluster
+Internal Traffic Policy:  Cluster
+Events:                   <none>
+ok 1.0.0

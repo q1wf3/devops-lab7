@@ -1,0 +1,14 @@
+deployment.apps/ticket-service scaled
+Waiting for deployment "ticket-service" rollout to finish: 2 of 4 updated replicas are available...
+Waiting for deployment "ticket-service" rollout to finish: 3 of 4 updated replicas are available...
+deployment "ticket-service" successfully rolled out
+NAME                              READY   STATUS    RESTARTS   AGE
+ticket-service-84cd5cf875-k7p5q   1/1     Running   0          0s
+ticket-service-84cd5cf875-msdhm   1/1     Running   0          3s
+ticket-service-84cd5cf875-mtnq9   1/1     Running   0          3s
+ticket-service-84cd5cf875-nrwqh   1/1     Running   0          0s
+deployment.apps/ticket-service scaled
+deployment "ticket-service" successfully rolled out
+NAME                              READY   STATUS    RESTARTS   AGE
+ticket-service-84cd5cf875-msdhm   1/1     Running   0          6s
+ticket-service-84cd5cf875-mtnq9   1/1     Running   0          6s

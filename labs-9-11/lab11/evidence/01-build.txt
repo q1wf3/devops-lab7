@@ -1,0 +1,121 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 429B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/alpine:3.20
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/golang:1.22.12-alpine
+#3 DONE 0.7s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 60B done
+#4 DONE 0.0s
+
+#5 [stage-1 1/2] FROM docker.io/library/alpine:3.20@sha256:d9e853e87e55526f6b2917df91a2115c36dd7c696a35be12163d44e6e2a4b6bc
+#5 resolve docker.io/library/alpine:3.20@sha256:d9e853e87e55526f6b2917df91a2115c36dd7c696a35be12163d44e6e2a4b6bc 0.0s done
+#5 DONE 0.0s
+
+#6 [builder 1/6] FROM docker.io/library/golang:1.22.12-alpine@sha256:1699c10032ca2582ec89a24a1312d986a3f094aed3d5c1147b19880afe40e052
+#6 resolve docker.io/library/golang:1.22.12-alpine@sha256:1699c10032ca2582ec89a24a1312d986a3f094aed3d5c1147b19880afe40e052 0.0s done
+#6 DONE 0.0s
+
+#7 [internal] load build context
+#7 transferring context: 1.16kB done
+#7 DONE 0.0s
+
+#8 [builder 2/6] WORKDIR /src
+#8 CACHED
+
+#9 [builder 3/6] COPY ticket-service/go.mod ticket-service/go.sum ./
+#9 CACHED
+
+#10 [builder 4/6] RUN go mod download
+#10 CACHED
+
+#11 [builder 5/6] COPY ticket-service/ ./
+#11 CACHED
+
+#12 [builder 6/6] RUN CGO_ENABLED=0 go build -trimpath -ldflags="-s -w -X main.version=1.0.0" -o /out/server ./order
+#12 DONE 7.2s
+
+#5 [stage-1 1/2] FROM docker.io/library/alpine:3.20@sha256:d9e853e87e55526f6b2917df91a2115c36dd7c696a35be12163d44e6e2a4b6bc
+#5 CACHED
+
+#13 [stage-1 2/2] COPY --from=builder /out/server /app/server
+#13 DONE 0.1s
+
+#14 exporting to image
+#14 exporting layers
+#14 exporting layers 0.2s done
+#14 exporting manifest sha256:8b83048f896ce8b2afc2fbae7e4508aeba381dcbcfdd667f5ab0cf3656def2ef
+#14 exporting manifest sha256:8b83048f896ce8b2afc2fbae7e4508aeba381dcbcfdd667f5ab0cf3656def2ef done
+#14 exporting config sha256:bcdc96d965a504f8b2fd2b3c62459958feb0d82d6f5e85235e2f0dbb232c41d4 done
+#14 exporting attestation manifest sha256:dd82373ca5b620da0fd9b5937fc9c02241f287f80f28bbc3bf71817d703b1ad6 done
+#14 exporting manifest list sha256:9a04436a24ac722738ff97fcdca2e6c4e44312108471cc3f0e1a0f709e813c2f done
+#14 naming to docker.io/library/q1wf3-ticket-lab9:1.0.0 done
+#14 unpacking to docker.io/library/q1wf3-ticket-lab9:1.0.0 0.0s done
+#14 DONE 0.3s
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 429B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/alpine:3.20
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/golang:1.22.12-alpine
+#3 DONE 0.3s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 60B done
+#4 DONE 0.0s
+
+#5 [stage-1 1/2] FROM docker.io/library/alpine:3.20@sha256:d9e853e87e55526f6b2917df91a2115c36dd7c696a35be12163d44e6e2a4b6bc
+#5 resolve docker.io/library/alpine:3.20@sha256:d9e853e87e55526f6b2917df91a2115c36dd7c696a35be12163d44e6e2a4b6bc done
+#5 DONE 0.0s
+
+#6 [builder 1/6] FROM docker.io/library/golang:1.22.12-alpine@sha256:1699c10032ca2582ec89a24a1312d986a3f094aed3d5c1147b19880afe40e052
+#6 resolve docker.io/library/golang:1.22.12-alpine@sha256:1699c10032ca2582ec89a24a1312d986a3f094aed3d5c1147b19880afe40e052 done
+#6 DONE 0.0s
+
+#7 [internal] load build context
+#7 transferring context: 1.16kB done
+#7 DONE 0.0s
+
+#8 [builder 3/6] COPY ticket-service/go.mod ticket-service/go.sum ./
+#8 CACHED
+
+#9 [builder 2/6] WORKDIR /src
+#9 CACHED
+
+#10 [builder 4/6] RUN go mod download
+#10 CACHED
+
+#11 [builder 5/6] COPY ticket-service/ ./
+#11 CACHED
+
+#12 [builder 6/6] RUN CGO_ENABLED=0 go build -trimpath -ldflags="-s -w -X main.version=1.1.0" -o /out/server ./order
+#12 DONE 6.5s
+
+#5 [stage-1 1/2] FROM docker.io/library/alpine:3.20@sha256:d9e853e87e55526f6b2917df91a2115c36dd7c696a35be12163d44e6e2a4b6bc
+#5 CACHED
+
+#13 [stage-1 2/2] COPY --from=builder /out/server /app/server
+#13 DONE 0.1s
+
+#14 exporting to image
+#14 exporting layers
+#14 exporting layers 0.2s done
+#14 exporting manifest sha256:b9f585d3b84801288b2c5e41da896fe1b751f2309e32e9a6d65679472d2f7e86 done
+#14 exporting config sha256:d3f1c19d03c8ae49fe5902b58172dfd9ff779cacc894cd11efdb07da4bd0561f done
+#14 exporting attestation manifest sha256:91dbb5b12f3d4a32c6ec4a86688c82b55d5e312187116753c47061b3ddcd3191 done
+#14 exporting manifest list sha256:f450d842aa8db78d625880c8c896a6daf7b1c4815edbb442b90fcd650283e782 done
+#14 naming to docker.io/library/q1wf3-ticket-lab9:1.1.0 done
+#14 unpacking to docker.io/library/q1wf3-ticket-lab9:1.1.0 0.0s done
+#14 DONE 0.3s
+Image: "q1wf3-ticket-lab9:1.0.0" with ID "sha256:9a04436a24ac722738ff97fcdca2e6c4e44312108471cc3f0e1a0f709e813c2f" not yet present on node "q1wf3-labs-control-plane", loading...
+Image: "q1wf3-ticket-lab9:1.1.0" with ID "sha256:f450d842aa8db78d625880c8c896a6daf7b1c4815edbb442b90fcd650283e782" not yet present on node "q1wf3-labs-control-plane", loading...

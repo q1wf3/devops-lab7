@@ -1,0 +1,75 @@
+ Container q1wf3-devops10-proxy-1 Stopping
+ Container q1wf3-devops10-proxy-1 Stopped
+ Container q1wf3-devops10-proxy-1 Removing
+ Container q1wf3-devops10-proxy-1 Removed
+ Container q1wf3-devops10-app-1 Stopping
+ Container q1wf3-devops10-app-1 Stopped
+ Container q1wf3-devops10-app-1 Removing
+ Container q1wf3-devops10-app-1 Removed
+ Container q1wf3-devops10-db-1 Stopping
+ Container q1wf3-devops10-db-1 Stopped
+ Container q1wf3-devops10-db-1 Removing
+ Container q1wf3-devops10-db-1 Removed
+ Network q1wf3-devops10_backend Removing
+ Volume q1wf3-devops10_pgdata Removing
+ Volume q1wf3-devops10_pgdata Removed
+ Network q1wf3-devops10_backend Removed
+ Network q1wf3-devops10_backend Creating
+ Network q1wf3-devops10_backend Created
+ Volume q1wf3-devops10_pgdata Creating
+ Volume q1wf3-devops10_pgdata Created
+ Container q1wf3-devops10-db-1 Creating
+ Container q1wf3-devops10-db-1 Created
+ Container q1wf3-devops10-app-1 Creating
+ Container q1wf3-devops10-app-1 Created
+ Container q1wf3-devops10-db-1 Starting
+ Container q1wf3-devops10-db-1 Started
+ Container q1wf3-devops10-app-1 Starting
+ Container q1wf3-devops10-app-1 Started
+app exited
+db running
+app-1  | level=info svc=ticket ts=2026-12-07T09:42:17.02098576Z caller=main.go:48 msg="service started"
+app-1  | level=error svc=ticket ts=2026-12-07T09:42:17.021804093Z caller=main.go:60 msg="cannot connect to db or initialize schema" err="dial tcp 172.24.0.2:5432: connect: connection refused"
+Application exit code: 1
+ Container q1wf3-devops10-app-1 Stopping
+ Container q1wf3-devops10-app-1 Stopped
+ Container q1wf3-devops10-app-1 Removing
+ Container q1wf3-devops10-app-1 Removed
+ Container q1wf3-devops10-db-1 Stopping
+ Container q1wf3-devops10-db-1 Stopped
+ Container q1wf3-devops10-db-1 Removing
+ Container q1wf3-devops10-db-1 Removed
+ Network q1wf3-devops10_backend Removing
+ Volume q1wf3-devops10_pgdata Removing
+ Volume q1wf3-devops10_pgdata Removed
+ Network q1wf3-devops10_backend Removed
+ Network q1wf3-devops10_backend Creating
+ Network q1wf3-devops10_backend Created
+ Volume q1wf3-devops10_pgdata Creating
+ Volume q1wf3-devops10_pgdata Created
+ Container q1wf3-devops10-db-1 Creating
+ Container q1wf3-devops10-db-1 Created
+ Container q1wf3-devops10-app-1 Creating
+ Container q1wf3-devops10-app-1 Created
+ Container q1wf3-devops10-proxy-1 Creating
+ Container q1wf3-devops10-proxy-1 Created
+ Container q1wf3-devops10-db-1 Starting
+ Container q1wf3-devops10-db-1 Started
+ Container q1wf3-devops10-db-1 Waiting
+ Container q1wf3-devops10-db-1 Healthy
+ Container q1wf3-devops10-app-1 Starting
+ Container q1wf3-devops10-app-1 Started
+ Container q1wf3-devops10-app-1 Waiting
+ Container q1wf3-devops10-app-1 Healthy
+ Container q1wf3-devops10-proxy-1 Starting
+ Container q1wf3-devops10-proxy-1 Started
+ Container q1wf3-devops10-proxy-1 Waiting
+ Container q1wf3-devops10-app-1 Waiting
+ Container q1wf3-devops10-db-1 Waiting
+ Container q1wf3-devops10-proxy-1 Healthy
+ Container q1wf3-devops10-app-1 Healthy
+ Container q1wf3-devops10-db-1 Healthy
+app Up 4 seconds (healthy)
+db Up 6 seconds (healthy)
+proxy Up Less than a second
+ok dev

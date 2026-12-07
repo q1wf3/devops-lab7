@@ -1,0 +1,15 @@
+NAME                       STATUS   ROLES           AGE   VERSION
+q1wf3-labs-control-plane   Ready    control-plane   59s   v1.37.0
+deployment.apps/ticket-service created
+service/ticket-service created
+Waiting for deployment "ticket-service" rollout to finish: 0 of 2 updated replicas are available...
+Waiting for deployment "ticket-service" rollout to finish: 1 of 2 updated replicas are available...
+deployment "ticket-service" successfully rolled out
+NAME                              READY   STATUS    RESTARTS   AGE
+ticket-service-84cd5cf875-msdhm   1/1     Running   0          1s
+ticket-service-84cd5cf875-mtnq9   1/1     Running   0          1s
+NAME             TYPE        CLUSTER-IP      EXTERNAL-IP   PORT(S)   AGE
+ticket-service   ClusterIP   10.96.156.135   <none>        80/TCP    1s
+ok 1.0.0
+{"id":"cb46bdec-6472-4445-9680-66744ac4aaed"}
+{"ticket":{"id":"cb46bdec-6472-4445-9680-66744ac4aaed","event_name":"Kind","seat":"K8","price":1500,"sold":false}}

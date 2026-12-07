@@ -1,0 +1,16 @@
+deployment.apps/ticket-service image updated
+NAME                              READY   STATUS             RESTARTS   AGE
+ticket-service-84cd5cf875-pz79d   1/1     Running            0          17s
+ticket-service-84cd5cf875-twwgf   1/1     Running            0          18s
+ticket-service-96c55f76f-z688s    0/1     ImagePullBackOff   0          17s
+Events:
+  Type     Reason     Age               From               Message
+  ----     ------     ----              ----               -------
+  Normal   Scheduled  17s               default-scheduler  Successfully assigned q1wf3-lab11/ticket-service-96c55f76f-z688s to q1wf3-labs-control-plane
+  Warning  Failed     15s               kubelet            Failed to pull image "q1wf3-ticket-lab9:does-not-exist-demo": failed to pull and unpack image "docker.io/library/q1wf3-ticket-lab9:does-not-exist-demo": failed to resolve reference "docker.io/library/q1wf3-ticket-lab9:does-not-exist-demo": pull access denied, repository does not exist or may require authorization: server message: insufficient_scope: authorization failed
+  Warning  Failed     15s               kubelet            Error: ErrImagePull
+  Normal   BackOff    15s               kubelet            Back-off pulling image "q1wf3-ticket-lab9:does-not-exist-demo"
+  Warning  Failed     15s               kubelet            Error: ImagePullBackOff
+  Normal   Pulling    1s (x2 over 16s)  kubelet            Pulling image "q1wf3-ticket-lab9:does-not-exist-demo"
+deployment.apps/ticket-service configured
+deployment "ticket-service" successfully rolled out

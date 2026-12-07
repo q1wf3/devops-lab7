@@ -1,0 +1,41 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile.naive
+#1 transferring dockerfile: 166B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/golang:1.22.12
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 99B done
+#3 DONE 0.0s
+
+#4 [1/4] FROM docker.io/library/golang:1.22.12@sha256:1cf6c45ba39db9fd6db16922041d074a63c935556a05c5ccb62d181034df7f02
+#4 resolve docker.io/library/golang:1.22.12@sha256:1cf6c45ba39db9fd6db16922041d074a63c935556a05c5ccb62d181034df7f02 0.0s done
+#4 DONE 0.0s
+
+#5 [2/4] WORKDIR /src
+#5 CACHED
+
+#6 [internal] load build context
+#6 transferring context: 2.07kB done
+#6 DONE 0.0s
+
+#7 [3/4] COPY . .
+#7 DONE 0.2s
+
+#8 [4/4] RUN go build -o /app/hash-service .
+#8 DONE 5.6s
+
+#9 exporting to image
+#9 exporting layers
+#9 exporting layers 1.6s done
+#9 exporting manifest sha256:6261d4604d49b50c70e0baf37dc97a32194f96cc65aa3a37becba18f16c24c7d done
+#9 exporting config sha256:73a93bbb259a6106f65e8801c3814551780b04087098a3924126400a35600299 done
+#9 exporting attestation manifest sha256:ff960bf04bb27d9f96628c3149eec7d99d27602c1f698474aeabae2e751a2a23 done
+#9 exporting manifest list sha256:4a094c3db826d73cbffdee6bdda7189e8979023177a68ab593f16be0e5c9b4a3 done
+#9 naming to docker.io/library/q1wf3-lab9:context-filtered done
+#9 unpacking to docker.io/library/q1wf3-lab9:context-filtered
+#9 unpacking to docker.io/library/q1wf3-lab9:context-filtered 0.2s done
+#9 DONE 1.8s

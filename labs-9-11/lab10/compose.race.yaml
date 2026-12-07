@@ -1,0 +1,8 @@
+services:
+  db:
+    # Искусственная задержка делает гонку на чистом томе воспроизводимой.
+    entrypoint: ["/bin/sh", "-c", "sleep 15; exec docker-entrypoint.sh postgres"]
+  app:
+    depends_on:
+      db:
+        condition: service_started

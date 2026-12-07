@@ -1,0 +1,9 @@
+POST /hash/sha256, payload abc
+{"hash":"ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad"}
+POST /hash/md5, payload abc
+{"hash":"900150983cd24fb0d6963f7d28e17f72"}
+q1wf3-lab9-fail Up 11 seconds (unhealthy)
+q1wf3-lab9-ok Up 12 seconds (healthy)
+2026/12/07 09:40:56 healthcheck: HTTP 500
+2026/12/07 09:40:59 healthcheck: HTTP 500
+2026/12/07 09:41:02 healthcheck: HTTP 500

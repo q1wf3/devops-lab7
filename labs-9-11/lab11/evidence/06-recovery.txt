@@ -1,0 +1,11 @@
+NAME                              UID
+ticket-service-84cd5cf875-pz79d   a59cea79-3444-4e8b-a0b5-405e62ceea4c
+ticket-service-84cd5cf875-twwgf   06e66d0c-abc3-4f4a-b0ac-2299db8e7d37
+ticket-service-96c55f76f-z688s    0a4b19a3-879e-4bc9-89c8-8ad384b42d81
+pod "ticket-service-84cd5cf875-pz79d" deleted from q1wf3-lab11 namespace
+Waiting for deployment "ticket-service" rollout to finish: 1 of 2 updated replicas are available...
+deployment "ticket-service" successfully rolled out
+NAME                              UID                                    PHASE
+ticket-service-84cd5cf875-sfkgn   5df2ffce-9819-4440-b1f4-ec1d7db699a4   Running
+ticket-service-84cd5cf875-twwgf   06e66d0c-abc3-4f4a-b0ac-2299db8e7d37   Running
+ticket-service-96c55f76f-z688s    0a4b19a3-879e-4bc9-89c8-8ad384b42d81   Pending

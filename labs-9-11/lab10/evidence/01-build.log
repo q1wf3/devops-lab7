@@ -1,0 +1,64 @@
+ Image q1wf3-devops10-app Building
+#1 [internal] load local bake definitions
+#1 reading from stdin 594B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 429B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/alpine:3.20
+#3 DONE 0.0s
+
+#4 [internal] load metadata for docker.io/library/golang:1.22.12-alpine
+#4 DONE 1.5s
+
+#5 [internal] load .dockerignore
+#5 transferring context: 60B done
+#5 DONE 0.0s
+
+#6 [builder 1/6] FROM docker.io/library/golang:1.22.12-alpine@sha256:1699c10032ca2582ec89a24a1312d986a3f094aed3d5c1147b19880afe40e052
+#6 resolve docker.io/library/golang:1.22.12-alpine@sha256:1699c10032ca2582ec89a24a1312d986a3f094aed3d5c1147b19880afe40e052 done
+#6 DONE 0.0s
+
+#7 [stage-1 1/2] FROM docker.io/library/alpine:3.20@sha256:d9e853e87e55526f6b2917df91a2115c36dd7c696a35be12163d44e6e2a4b6bc
+#7 resolve docker.io/library/alpine:3.20@sha256:d9e853e87e55526f6b2917df91a2115c36dd7c696a35be12163d44e6e2a4b6bc done
+#7 CACHED
+
+#8 [internal] load build context
+#8 transferring context: 44.61kB done
+#8 DONE 0.0s
+
+#9 [builder 2/6] WORKDIR /src
+#9 CACHED
+
+#10 [builder 3/6] COPY ticket-service/go.mod ticket-service/go.sum ./
+#10 DONE 0.0s
+
+#11 [builder 4/6] RUN go mod download
+#11 DONE 26.3s
+
+#12 [builder 5/6] COPY ticket-service/ ./
+#12 DONE 0.0s
+
+#13 [builder 6/6] RUN CGO_ENABLED=0 go build -trimpath -ldflags="-s -w -X main.version=dev" -o /out/server ./order
+#13 DONE 4.3s
+
+#14 [stage-1 2/2] COPY --from=builder /out/server /app/server
+#14 DONE 0.0s
+
+#15 exporting to image
+#15 exporting layers
+#15 exporting layers 0.3s done
+#15 exporting manifest sha256:fe79feea65e3e3075b2a3b49a00aeb0adfbc7b5b151efff1f11cea12d20bcf6a
+#15 exporting manifest sha256:fe79feea65e3e3075b2a3b49a00aeb0adfbc7b5b151efff1f11cea12d20bcf6a done
+#15 exporting config sha256:7940835e49a752b611f22855e13b5dd4ede3dff000e92fdfb7e83fbe0c3ffd38 done
+#15 exporting attestation manifest sha256:86a32afcaff67c35490c29959e2ef140eb40459df8743a10bb0f061a4ea9979f done
+#15 exporting manifest list sha256:d0d551a2f9d16412aee194cf8a3b18b9384951ea06c05a44d90e9fb40fce8b92 done
+#15 naming to docker.io/library/q1wf3-devops10-app:latest done
+#15 unpacking to docker.io/library/q1wf3-devops10-app:latest 0.0s done
+#15 DONE 0.3s
+
+#16 resolving provenance for metadata file
+#16 DONE 0.0s
+ Image q1wf3-devops10-app Built
