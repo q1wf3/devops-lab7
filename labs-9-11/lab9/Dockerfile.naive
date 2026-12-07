@@ -1,0 +1,6 @@
+FROM golang:1.22.12
+WORKDIR /src
+COPY . .
+RUN go build -o /app/hash-service .
+EXPOSE 8080
+ENTRYPOINT ["/app/hash-service"]
